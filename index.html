@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Srozumitelný úvod do algoritmů, algoritmizace a vývojových diagramů. Vyzkoušejte si krátký kvíz.">
+  <title>Algoritmy srozumitelně</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#uvod" aria-label="Algoritmy srozumitelně – úvod">
+      <span class="brand-mark" aria-hidden="true">A<span>.</span></span>
+      <span>Algoritmy <span class="brand-light">srozumitelně</span></span>
+    </a>
+    <nav aria-label="Hlavní navigace">
+      <a href="#algoritmus">Algoritmus</a>
+      <a href="#diagramy">Vývojové diagramy</a>
+      <a href="#algoritmizace">Algoritmizace</a>
+      <a class="nav-quiz" href="#kviz">Krátký test <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="uvod">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> ZÁKLADY INFORMATIKY · 5 MINUT</p>
+        <h1>Po malých krocích<br>k <span>velkému řešení.</span></h1>
+        <p class="hero-intro">Co mají společného recept, návod na cestu a počítačový program? Všechny se řídí algoritmem. Pojďme zjistit, jak takové postupy vymýšlet a kreslit.</p>
+        <a class="button button-primary" href="#algoritmus">Pustit se do toho <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span> Bez složitých slov. S příklady ze života.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-glow"></div>
+        <div class="code-card">
+          <div class="code-top"><span></span><span></span><span></span><small>recept.alg</small></div>
+          <div class="code-lines">
+            <p><i>01</i><b class="code-purple">ZAČÁTEK</b></p>
+            <p><i>02</i><b class="code-blue">vezmi</b> hrnek</p>
+            <p><i>03</i><b class="code-blue">přidej</b> čaj</p>
+            <p><i>04</i><b class="code-green">opakuj</b> × 1</p>
+            <p><i>05</i><b class="code-yellow">zalij</b> horkou vodou</p>
+            <p><i>06</i><b class="code-purple">KONEC</b></p>
+          </div>
+          <div class="code-stamp">6 KROKŮ<br><strong>1 ČAJ</strong></div>
+        </div>
+        <div class="float-chip chip-one"><span>↗</span> jasný postup</div>
+        <div class="float-chip chip-two"><span>✓</span> funguje pokaždé</div>
+        <div class="hero-scribble" aria-hidden="true">step by step</div>
+      </div>
+      <div class="hero-bottom"><span>01 — 04</span><span>SCROLLUJ A OBJEVUJ</span><span aria-hidden="true">↓</span></div>
+    </section>
+
+    <section class="section concept-section" id="algoritmus">
+      <div class="section-heading">
+        <p class="eyebrow">01 / CO JE ALGORITMUS?</p>
+        <h2>Návod, který<br><span>nezapomene krok.</span></h2>
+      </div>
+      <div class="concept-content">
+        <p class="lead">Algoritmus je <strong>přesný postup krok za krokem</strong>, který vede k vyřešení úlohy nebo splnění cíle.</p>
+        <p>Můžeš podle něj uvařit čaj, seřadit čísla nebo najít cestu do školy. Počítač potřebuje pokyny obzvlášť jasné — neuhodne, co jsi „asi myslel/a“.</p>
+        <div class="callout"><span class="callout-icon" aria-hidden="true">✦</span><p><strong>Dobrý algoritmus</strong> má srozumitelné kroky, správné pořadí a po konečném počtu kroků skončí.</p></div>
+      </div>
+      <div class="steps-strip" aria-label="Příklad algoritmu na přípravu čaje">
+        <div class="example-label"><span class="label-icon" aria-hidden="true">☕</span><span>PŘÍKLAD ZE ŽIVOTA<small>Jak udělat čaj</small></span></div>
+        <div class="mini-step"><span>01</span>Ohřej vodu</div>
+        <span class="step-arrow" aria-hidden="true">→</span>
+        <div class="mini-step"><span>02</span>Vlož sáček</div>
+        <span class="step-arrow" aria-hidden="true">→</span>
+        <div class="mini-step"><span>03</span>Zalij vodou</div>
+        <span class="step-arrow" aria-hidden="true">→</span>
+        <div class="mini-step"><span>04</span>Počkej 3 min</div>
+      </div>
+    </section>
+
+    <section class="section diagram-section" id="diagramy">
+      <div class="diagram-heading">
+        <div>
+          <p class="eyebrow">02 / VÝVOJOVÉ DIAGRAMY</p>
+          <h2>Postup, který<br><span>je vidět.</span></h2>
+        </div>
+        <p class="diagram-intro">Vývojový diagram je obrázek algoritmu. Tvary představují různé druhy kroků, šipky ukazují, kudy pokračovat.</p>
+      </div>
+      <div class="diagram-board">
+        <div class="board-top"><span><span class="board-dot"></span> PŘÍKLAD · SUDÉ, NEBO LICHÉ?</span><span>VÝVOJOVÝ DIAGRAM <span aria-hidden="true">↗</span></span></div>
+        <div class="flowchart-wrap">
+          <svg class="flowchart" viewBox="0 0 760 510" role="img" aria-labelledby="flow-title flow-desc">
+            <title id="flow-title">Vývojový diagram pro určení sudého nebo lichého čísla</title>
+            <desc id="flow-desc">Začni, zadej číslo, rozhodni, zda je zbytek po dělení dvěma nula. Pokud ano, vypiš sudé; pokud ne, vypiš liché; pak konec.</desc>
+            <defs>
+              <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+                <path d="M0,0 L9,4.5 L0,9 Z" fill="#75809c"></path>
+              </marker>
+            </defs>
+            <g class="flow-lines">
+              <path d="M380 67 V98"></path>
+              <path d="M380 148 V178"></path>
+              <path d="M328 230 H203 V273"></path>
+              <path d="M432 230 H557 V273"></path>
+              <path d="M203 323 V367 H380"></path>
+              <path d="M557 323 V367 H380"></path>
+              <path d="M380 367 V400"></path>
+              <path d="M380 444 V465"></path>
+            </g>
+            <g class="flow-labels"><text x="231" y="218">ANO</text><text x="514" y="218">NE</text></g>
+            <rect class="flow-terminal" x="315" y="23" width="130" height="44" rx="22"></rect>
+            <text class="flow-text" x="380" y="50">START</text>
+            <polygon class="flow-input" points="340,98 445,98 420,148 315,148"></polygon>
+            <text class="flow-text" x="380" y="128">Zadej číslo</text>
+            <polygon class="flow-decision" points="380,178 432,230 380,282 328,230"></polygon>
+            <text class="flow-text flow-question" x="380" y="226">Dělitelné</text>
+            <text class="flow-text flow-question" x="380" y="242">2?</text>
+            <rect class="flow-output" x="143" y="273" width="120" height="50" rx="5"></rect>
+            <text class="flow-text" x="203" y="303">Vypiš SUDÉ</text>
+            <rect class="flow-output" x="497" y="273" width="120" height="50" rx="5"></rect>
+            <text class="flow-text" x="557" y="303">Vypiš LICHÉ</text>
+            <rect class="flow-terminal" x="315" y="400" width="130" height="44" rx="22"></rect>
+            <text class="flow-text" x="380" y="427">KONEC</text>
+            <text class="flow-hint" x="380" y="493">Každá šipka má svůj směr — sleduj cestu od STARTU.</text>
+          </svg>
+        </div>
+        <div class="legend">
+          <div><span class="shape shape-oval"></span><span><strong>Ovál</strong><small>začátek / konec</small></span></div>
+          <div><span class="shape shape-box"></span><span><strong>Obdélník</strong><small>úkon nebo výpočet</small></span></div>
+          <div><span class="shape shape-diamond"></span><span><strong>Kosočtverec</strong><small>rozhodnutí (ano / ne)</small></span></div>
+          <div><span class="shape shape-arrow">→</span><span><strong>Šipka</strong><small>směr postupu</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section algorithm-section" id="algoritmizace">
+      <div class="algorithm-intro">
+        <p class="eyebrow">03 / ALGORITMIZACE</p>
+        <h2>Od nápadu<br>k <span>postupu.</span></h2>
+        <p>Algoritmizace je proces, při kterém hledáme a zapisujeme řešení úlohy jako algoritmus.</p>
+      </div>
+      <div class="algorithm-list">
+        <article class="algorithm-item">
+          <span class="algorithm-number">01</span>
+          <div><h3>Ujasni si zadání</h3><p>Co je cílem? Co už víš a co potřebuješ zjistit?</p></div>
+          <span class="algorithm-symbol" aria-hidden="true">⌕</span>
+        </article>
+        <article class="algorithm-item">
+          <span class="algorithm-number">02</span>
+          <div><h3>Rozděl úlohu</h3><p>Velký problém rozděl na menší, zvládnutelné kroky.</p></div>
+          <span class="algorithm-symbol" aria-hidden="true">⊞</span>
+        </article>
+        <article class="algorithm-item">
+          <span class="algorithm-number">03</span>
+          <div><h3>Naplánuj pořadí</h3><p>Rozhodni, co se stane nejdřív a co potom.</p></div>
+          <span class="algorithm-symbol" aria-hidden="true">↗</span>
+        </article>
+        <article class="algorithm-item">
+          <span class="algorithm-number">04</span>
+          <div><h3>Otestuj a vylepši</h3><p>Vyzkoušej postup na příkladu. Našel/našla jsi zádrhel? Uprav ho.</p></div>
+          <span class="algorithm-symbol" aria-hidden="true">⟳</span>
+        </article>
+      </div>
+      <div class="algorithm-footer"><span aria-hidden="true">✦</span> Chyba v postupu není konec — je to vodítko k lepšímu řešení.</div>
+    </section>
+
+    <section class="quiz-section" id="kviz">
+      <div class="quiz-decor quiz-decor-one" aria-hidden="true">?</div>
+      <div class="quiz-decor quiz-decor-two" aria-hidden="true">✳</div>
+      <div class="quiz-header">
+        <p class="eyebrow">04 / TEĎ JSI NA ŘADĚ</p>
+        <h2>Malý kvíz.<br><span>Velký mozek.</span></h2>
+        <p>5 otázek. Bez stresu. Ověř si, co už víš.</p>
+      </div>
+      <form class="quiz-form" id="quiz-form">
+        <fieldset class="question" data-question="q1">
+          <legend><span>01</span> Co nejlépe popisuje algoritmus?</legend>
+          <label><input type="radio" name="q1" value="a"><span class="radio-mark"></span> Náhodný seznam nápadů</label>
+          <label><input type="radio" name="q1" value="b"><span class="radio-mark"></span> Přesný postup krok za krokem</label>
+          <label><input type="radio" name="q1" value="c"><span class="radio-mark"></span> Jen počítačový program</label>
+        </fieldset>
+        <fieldset class="question" data-question="q2">
+          <legend><span>02</span> Který tvar ve vývojovém diagramu značí rozhodnutí?</legend>
+          <label><input type="radio" name="q2" value="a"><span class="radio-mark"></span> Kosočtverec</label>
+          <label><input type="radio" name="q2" value="b"><span class="radio-mark"></span> Ovál</label>
+          <label><input type="radio" name="q2" value="c"><span class="radio-mark"></span> Šipka</label>
+        </fieldset>
+        <fieldset class="question" data-question="q3">
+          <legend><span>03</span> Co obvykle ukazují šipky v diagramu?</legend>
+          <label><input type="radio" name="q3" value="a"><span class="radio-mark"></span> Kde je nejdůležitější krok</label>
+          <label><input type="radio" name="q3" value="b"><span class="radio-mark"></span> Pořadí otázek v testu</label>
+          <label><input type="radio" name="q3" value="c"><span class="radio-mark"></span> Směr a návaznost kroků</label>
+        </fieldset>
+        <fieldset class="question" data-question="q4">
+          <legend><span>04</span> Co patří k algoritmizaci?</legend>
+          <label><input type="radio" name="q4" value="a"><span class="radio-mark"></span> Jen přepisování zadání</label>
+          <label><input type="radio" name="q4" value="b"><span class="radio-mark"></span> Rozdělení úlohy na menší kroky</label>
+          <label><input type="radio" name="q4" value="c"><span class="radio-mark"></span> Vynechání testování</label>
+        </fieldset>
+        <fieldset class="question" data-question="q5">
+          <legend><span>05</span> Proč je užitečné algoritmus otestovat?</legend>
+          <label><input type="radio" name="q5" value="a"><span class="radio-mark"></span> Abychom našli chyby a ověřili výsledek</label>
+          <label><input type="radio" name="q5" value="b"><span class="radio-mark"></span> Aby měl více kroků</label>
+          <label><input type="radio" name="q5" value="c"><span class="radio-mark"></span> Abychom nemuseli řešit zadání</label>
+        </fieldset>
+        <div class="quiz-actions">
+          <button class="button button-primary quiz-submit" type="submit">Vyhodnotit test <span aria-hidden="true">→</span></button>
+          <button class="button button-reset" type="reset">Začít znovu</button>
+          <p class="quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#uvod"><span class="brand-mark" aria-hidden="true">A<span>.</span></span><span>Algoritmy <span class="brand-light">srozumitelně</span></span></a>
+    <p>Každý velký nápad začíná prvním krokem.</p>
+    <a class="source-link" href="citace.md">Zdroje a citace <span aria-hidden="true">↗</span></a>
+    <div class="validator-links" aria-label="Validace stránky">
+      <span>Validace:</span>
+      <a id="validate-html" href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">HTML <span aria-hidden="true">↗</span></a>
+      <a id="validate-css" href="https://jigsaw.w3.org/css-validator/" target="_blank" rel="noopener noreferrer">CSS <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+
+  <script>
+    const answers = { q1: "b", q2: "a", q3: "c", q4: "b", q5: "a" };
+    const form = document.querySelector("#quiz-form");
+    const result = document.querySelector("#quiz-result");
+    const isHosted = window.location.protocol === "http:" || window.location.protocol === "https:";
+
+    if (isHosted) {
+      document.querySelector("#validate-html").href =
+        `https://validator.w3.org/nu/?doc=${encodeURIComponent(window.location.href)}`;
+      document.querySelector("#validate-css").href =
+        `https://jigsaw.w3.org/css-validator/validator?uri=${encodeURIComponent(new URL("style.css", window.location.href).href)}&profile=css3&usermedium=all&warning=1&vextwarning=`;
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      let score = 0;
+      let unanswered = 0;
+
+      for (const [question, answer] of Object.entries(answers)) {
+        const selected = form.querySelector(`input[name="${question}"]:checked`);
+        const fieldset = form.querySelector(`[data-question="${question}"]`);
+        fieldset.classList.remove("question-correct", "question-incorrect", "question-unanswered");
+
+        if (!selected) {
+          unanswered++;
+          fieldset.classList.add("question-unanswered");
+        } else if (selected.value === answer) {
+          score++;
+          fieldset.classList.add("question-correct");
+        } else {
+          fieldset.classList.add("question-incorrect");
+        }
+      }
+
+      const message = score === 5
+        ? "Skvělé! Máš všech 5 odpovědí správně. 🎉"
+        : `Máš ${score} z 5 správně.${unanswered ? ` Ještě ${unanswered} ${unanswered === 1 ? "otázka čeká" : unanswered < 5 ? "otázky čekají" : "otázek čeká"} na odpověď.` : " Zeleně jsou označené správné odpovědi."}`;
+      result.textContent = message;
+      result.classList.add("result-visible");
+      result.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    form.addEventListener("reset", () => {
+      for (const fieldset of form.querySelectorAll(".question")) {
+        fieldset.classList.remove("question-correct", "question-incorrect", "question-unanswered");
+      }
+      result.textContent = "";
+      result.classList.remove("result-visible");
+    });
+  </script>
+</body>
+</html>
