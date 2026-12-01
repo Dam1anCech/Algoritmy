@@ -104,15 +104,6 @@ h1, h2 { font-family: var(--display); letter-spacing: -2px; }
 .board-dot { width: 6px; height: 6px; display: inline-block; margin-right: 7px; border-radius: 50%; background: #7dc49b; }
 .flowchart-wrap { padding: 18px 5% 0; display: flex; justify-content: center; }
 .flowchart { width: min(100%, 700px); height: auto; overflow: visible; }
-.flow-lines path { fill: none; stroke: #75809c; stroke-width: 1.7; marker-end: url(#arrow); }
-.flow-terminal { fill: #f0eeff; stroke: #7768d8; stroke-width: 1.4; }
-.flow-input { fill: #eaf5fb; stroke: #6aabc8; stroke-width: 1.4; }
-.flow-decision { fill: #fff5df; stroke: #ddb04d; stroke-width: 1.4; }
-.flow-output { fill: #eff8ec; stroke: #82b677; stroke-width: 1.4; }
-.flow-text { fill: #34374d; font: 600 12px var(--sans); text-anchor: middle; dominant-baseline: middle; }
-.flow-question { font-size: 11px; }
-.flow-labels text { fill: #74778c; font: 500 9px var(--mono); text-anchor: middle; }
-.flow-hint { fill: #999bad; font: 10px var(--sans); text-anchor: middle; }
 .legend { margin: 0 24px; padding: 18px 7px 20px; display: flex; justify-content: space-around; gap: 15px; border-top: 1px solid #eeeef4; }
 .legend > div { display: flex; align-items: center; gap: 9px; }
 .legend strong, .legend small { display: block; }
